@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://fq61in2qrqmc"]
+
+[ext_resource type="Terrain3DMaterial" uid="uid://ccvn15t8km0ft" path="res://demo/data/M_terrain.tres" id="1_vl4yw"]
+[ext_resource type="Terrain3DAssets" uid="uid://dal3jhw6241qg" path="res://demo/data/assets.tres" id="2_fponm"]
+[ext_resource type="Material" uid="uid://cgk4glwmc4vk2" path="res://addons/terrain_3d/extras/shaders/M_ocean.tres" id="3_6eunt"]
+[ext_resource type="Script" uid="uid://drxfexq5fw4v" path="res://code/terrain_water.gd" id="4_0od71"]
+[ext_resource type="PackedScene" uid="uid://dyqpqha4uslgb" path="res://sceens/test_player.tscn" id="5_uq31s"]
+[ext_resource type="PackedScene" uid="uid://bb2lp50sjndus" path="res://demo/components/Environment.tscn" id="6_bwj8o"]
+[ext_resource type="PackedScene" uid="uid://d3sr0a7dxfkr8" path="res://addons/terrain_3d/extras/particle_example/Terrain3DParticles.tscn" id="7_5vd6o"]
+[ext_resource type="PackedScene" uid="uid://v4u015sqdg7a" path="res://sceens/food_can.tscn" id="8_j6iy7"]
+
+[node name="brr rn rn" type="Node3D" unique_id=1820698863]
+
+[node name="Terrain3D" type="Terrain3D" parent="." unique_id=346579650 node_paths=PackedStringArray("water_node")]
+data_directory = "res://demo/data"
+material = ExtResource("1_vl4yw")
+assets = ExtResource("2_fponm")
+collision_mode = 3
+collision_mask = 3
+tessellation_level = 3
+mesh_size = 96
+cull_margin = 450.0
+ocean_enabled = true
+ocean_material = ExtResource("3_6eunt")
+top_level = true
+script = ExtResource("4_0od71")
+water_node = NodePath("../test player")
+water_level = 0.5
+metadata/_edit_lock_ = true
+
+[node name="test player" parent="." unique_id=1062515149 instance=ExtResource("5_uq31s")]
+transform = Transform3D(-4.6019597, 0, -1.9549856, 0, 5, 0, 1.9549856, 0, -4.6019597, 1363.7037, 16.870424, -1347.6096)
+
+[node name="Environment" parent="." unique_id=1453783303 instance=ExtResource("6_bwj8o")]
+
+[node name="DirectionalLight3D" parent="Environment" index="1"]
+transform = Transform3D(3, 0, 0, 0, 1.9283628, 2.2981334, 0, -2.2981334, 1.9283628, 0, 2000, 0)
+light_color = Color(0.59348434, 0.5647629, 0.37711796, 1)
+light_energy = 1.449
+light_angular_distance = 6.73
+shadow_blur = 4.243
+
+[node name="Terrain3DParticles" parent="." unique_id=1870918025 instance=ExtResource("7_5vd6o")]
+
+[node name="food_can" parent="." unique_id=489528051 instance=ExtResource("8_j6iy7")]
+transform = Transform3D(0.06999819, 0.070502624, 0.0113856895, 0.014170892, 0.0019138514, -0.098972335, -0.06999599, 0.0708923, -0.008651184, 1361.1106, 7.9454527, -1343.9868)
+
+[editable path="Environment"]

@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://dv6tc8m4u6qg4"]
+
+[ext_resource type="Texture2D" uid="uid://b4vxpqphq03mp" path="res://doc's/Screenshot 2026-11-24 100820.png" id="1_qn1rc"]
+[ext_resource type="FontFile" uid="uid://euw03qkgntpb" path="res://doc's/Jacquard12-Regular.ttf" id="2_y5hus"]
+[ext_resource type="Script" uid="uid://b8gl3ntvhesx1" path="res://code/button.gd" id="3_oiuna"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ojrw8"]
+bg_color = Color(0.49563795, 0.5442772, 0.5588138, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1ekeh"]
+bg_color = Color(0.09803922, 0.13333334, 0.13333334, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y5hus"]
+bg_color = Color(0.09019608, 0.1254902, 0.05882353, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+
+[node name="Node2D" type="Node2D" unique_id=88784834]
+
+[node name="Screenshot20261124100820" type="Sprite2D" parent="." unique_id=837668863]
+position = Vector2(654, 251)
+scale = Vector2(1.2724108, 1.3993399)
+texture = ExtResource("1_qn1rc")
+
+[node name="Button" type="Button" parent="." unique_id=1770339412]
+offset_left = 91.0
+offset_top = 422.0
+offset_right = 307.0
+offset_bottom = 512.0
+theme_override_colors/font_color = Color(0.2627451, 0.38431373, 0.5921569, 1)
+theme_override_colors/font_focus_color = Color(0.11372549, 0.15686275, 0.21176471, 1)
+theme_override_colors/font_pressed_color = Color(0.14901961, 0.2, 0.24705882, 1)
+theme_override_colors/font_hover_color = Color(0.5176471, 0.50980395, 0.43137255, 1)
+theme_override_fonts/font = ExtResource("2_y5hus")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_ojrw8")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1ekeh")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y5hus")
+text = "hmm lets goo"
+script = ExtResource("3_oiuna")
+
+[node name="Button2" type="Button" parent="." unique_id=488834787]
+offset_left = 585.0
+offset_top = 476.0
+offset_right = 801.0
+offset_bottom = 566.0
+theme_override_colors/font_color = Color(0.2627451, 0.38431373, 0.5921569, 1)
+theme_override_colors/font_focus_color = Color(0.11372549, 0.15686275, 0.21176471, 1)
+theme_override_colors/font_pressed_color = Color(0.14901961, 0.2, 0.24705882, 1)
+theme_override_colors/font_hover_color = Color(0.5176471, 0.50980395, 0.43137255, 1)
+theme_override_fonts/font = ExtResource("2_y5hus")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_ojrw8")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1ekeh")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y5hus")
+text = "rn
+"
+script = ExtResource("3_oiuna")

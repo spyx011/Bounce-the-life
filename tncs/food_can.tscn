@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://v4u015sqdg7a"]
+
+[ext_resource type="PackedScene" uid="uid://cop800kb2g3fu" path="res://food_can_1.tscn" id="1_hwf3w"]
+
+[node name="food can" type="Node3D" unique_id=231642073]
+
+[node name="food can 1" parent="." unique_id=1941369683 instance=ExtResource("1_hwf3w")]
